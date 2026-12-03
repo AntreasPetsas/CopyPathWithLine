@@ -22,7 +22,11 @@ The copied text is also shown in the status bar.
 - Visual Studio 2022 or later (17.0 up to 19.0), x64 or Arm64
 - To build: the **Visual Studio extension development** workload
 
-## Build and install
+## Install
+
+Download `CopyPathWithLine.vsix` from the [latest release](https://github.com/AntreasPetsas/CopyPathWithLine/releases/latest), double-click it, then restart Visual Studio.
+
+## Build from source
 
 1. Open `CopyPathWithLine.slnx` in Visual Studio.
 2. Build in **Release**.
